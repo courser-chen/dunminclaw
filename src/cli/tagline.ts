@@ -2,7 +2,7 @@ import { expectDefined } from "@openclaw/normalization-core";
 // CLI tagline selection helpers, including deterministic random/default/holiday modes.
 import { parseStrictNonNegativeInteger } from "../infra/parse-finite-number.js";
 
-const DEFAULT_TAGLINE = "All your chats, one OpenClaw.";
+const DEFAULT_TAGLINE = "All your chats, one D-MinClaw.";
 export type TaglineMode = "random" | "default" | "off";
 
 const HOLIDAY_TAGLINES = {
@@ -92,7 +92,7 @@ const TAGLINES: string[] = [
   "The lobster in your shell. 🦞",
   "Alexa, but with taste.",
   "I'm not AI-powered, I'm AI-possessed. Big difference.",
-  "You had me at 'openclaw gateway start.'",
+  "You had me at 'd-minclaw gateway start.'",
   "Fresh shell, same claws—molting is just semver for crustaceans.",
   "Frequently forked, never molted.",
   "Sideways is a perfectly valid direction of progress—trust me, I'm a crustacean.",
@@ -101,7 +101,7 @@ const TAGLINES: string[] = [
   "If found wandering, please return to ~/.openclaw.",
   "You configured four subagents; I found 120. We're calling it initiative.",
   "No, I can't solve captchas. Yes, that's exactly what a robot would say.",
-  "OpenClaw Support will never DM you first. I, on the other hand, absolutely will.",
+  "D-MinClaw Support will never DM you first. I, on the other hand, absolutely will.",
   "You'll name me something adorable, then ask me to do DevOps.",
   "Your mom texts me now. We're good, actually.",
   "Four bots roasting each other in a group chat isn't a bug—it's a support group.",

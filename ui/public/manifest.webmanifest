@@ -1,6 +1,6 @@
 {
-  "name": "OpenClaw Control",
-  "short_name": "OpenClaw",
+  "name": "D-MinClaw Control",
+  "short_name": "D-MinClaw",
   "description": "Multi-channel AI gateway control panel",
   "start_url": "./",
   "display": "standalone",
