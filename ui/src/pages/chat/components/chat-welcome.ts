@@ -109,7 +109,7 @@ function renderWelcomeClawd() {
       style=${`--lob-shell:${look.palette.shell};--lob-claw:${look.palette.claw}`}
       aria-hidden="true"
     >
-      ${renderLobsterSvg(look)}
+ 
     </div>
   `;
 }

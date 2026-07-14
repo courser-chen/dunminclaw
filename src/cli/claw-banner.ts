@@ -14,12 +14,12 @@ import type { RuntimeEnv } from "../runtime.js";
 // ▀▄█). Mascot and wordmark are separate so they can be tinted independently;
 // the wordmark starts on mascot row 2, keeping the claws above the text line.
 const MASCOT_ART = [
-  "▄███▄     ▄███▄",
-  "▀█▄█▀     ▀█▄█▀",
-  "     ▀▄ ▄▀",
-  "    ██ █ ██",
-  "    ▀█████▀",
-  "   ▄█▀ █ ▀█▄",
+  "████████████████                ████████████████",
+  "██████████████      ████████████",
+  "██████      ██  ██      ██████ ",
+  "████                    ████",
+  "██████      ██  ██      ████████",
+  "██████████████      ████████████",
 ] as const;
 // Claw tips with the pincer notch widened; swapping the top two rows in and
 // out produces the "snip".
@@ -27,10 +27,13 @@ const MASCOT_OPEN_ROWS = ["▄█▀█▄     ▄█▀█▄", "▀█ █▀ 
 const MASCOT_WIDTH = 15;
 const WORDMARK_ROW_OFFSET = 2;
 
-const WORDMARK_ART = [
-  "█▀▀▀█ █▀▀▀█ █▀▀▀▀ █▄  █ █▀▀▀▀ █     █▀▀▀█ █   █",
-  "█   █ █▀▀▀▀ █▀▀▀  █ ▀▄█ █     █     █▀▀▀█ █▄▀▄█",
-  "▀▀▀▀▀ ▀     ▀▀▀▀▀ ▀   ▀ ▀▀▀▀▀ ▀▀▀▀▀ ▀   ▀ ▀   ▀",
+const WORDMARK_ART: string[] = [
+  "██████╗ ██╗   ██╗ ██████╗██╗  ██╗ ██████╗ ██████╗ ",
+  "██╔═══██╗██║   ██║██╔════╝██║ ██╔╝██╔═══██╗██╔══██╗",
+  "██║   ██║██║   ██║██║     █████╔╝ ██║   ██║██████╔╝",
+  "██║   ██║██║   ██║██║     ██╔═██╗ ██║   ██║██╔══██╗",
+  "╚██████╔╝╚██████╔╝╚██████╗██║  ██╗╚██████╔╝██║  ██║",
+  " ╚═════╝  ╚═════╝  ╚═════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝  ╚═╝"
 ] as const;
 const GAP = 3;
 const BANNER_WIDTH = MASCOT_WIDTH + GAP + 48;

@@ -803,7 +803,7 @@ class AppSidebar extends OpenClawLightDomContentsElement {
             />
             ${this.renderLogoStandIn()}
           </span>
-          <span class="sidebar-brand__title">OpenClaw</span>
+          <span class="sidebar-brand__title">D-MinClaw</span>
         </a>
         <div class="sidebar-brand__actions">
           ${this.renderSearch()}

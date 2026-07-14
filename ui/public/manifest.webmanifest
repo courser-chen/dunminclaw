@@ -8,9 +8,9 @@
   "background_color": "#0a0a0a",
   "icons": [
     {
-      "src": "./favicon.svg",
+      "src": "./favicon-32.png",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     },
     {

@@ -57,8 +57,8 @@ export function formatCliBannerLine(version: string, options: BannerOptions = {}
     emojiOptions,
   );
   const rich = options.richTty ?? isRich();
-    const title = decorativePrefix("🦞", "D-MinClaw", emojiOptions);
-  const prefix = decorativeEmoji("🦞", emojiOptions);
+    const title = decorativePrefix("🌌", "D-MinClaw", emojiOptions);
+  const prefix = decorativeEmoji("🌌", emojiOptions);
   const indent = prefix ? `${prefix} ` : "";
   const columns = options.columns ?? process.stdout.columns ?? 120;
   const plainBaseLine = `${title} ${version} (${commitLabel})`;
@@ -126,6 +126,7 @@ export function emitCliBanner(version: string, options: BannerOptions = {}) {
   }
   const line = formatCliBannerLine(version, options);
   const art = resolveLobsterArt(options);
+
   process.stdout.write(`\n${art ? `${art}\n` : ""}${line}\n\n`);
   bannerEmitted = true;
 }
